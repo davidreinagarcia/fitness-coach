@@ -1,0 +1,4 @@
+# Daily fitness coach - fires at 4:30 AM Madrid time
+# Install: sudo cp fitness-coach.cron /etc/cron.d/fitness-coach
+CRON_TZ=Europe/Madrid
+30 4 * * * your_user /path/to/fitness_coach.py >> /path/to/logs/fitness_coach.log 2>&1

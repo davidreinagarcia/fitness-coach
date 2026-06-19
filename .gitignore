@@ -1,0 +1,6 @@
+.env
+state/fitness_session_id.txt
+state/fitness_memory.md
+logs/
+__pycache__/
+*.pyc
